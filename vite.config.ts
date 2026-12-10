@@ -14,7 +14,7 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'icon.svg'],
         manifest: {
-          id: '/',
+          id: 'rtv',
           name: 'Русско-турецкие войны: история противостояния',
           short_name: 'Войны РТ',
           description:
@@ -22,24 +22,24 @@ export default defineConfig(() => {
           theme_color: '#0F2342',
           background_color: '#FBF9F5',
           display: 'standalone',
-          start_url: '/',
-          scope: '/',
+          start_url: 'rtv',
+          scope: 'rtv',
           lang: 'ru',
           icons: [
             {
-              src: '/pwa-192x192.png',
+              src: '/rtv/pwa-192x192.png',
               sizes: '192x192',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-512x512.png',
+              src: '/rtv/pwa-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'any',
             },
             {
-              src: '/pwa-maskable-512x512.png',
+              src: '/rtv/pwa-maskable-512x512.png',
               sizes: '512x512',
               type: 'image/png',
               purpose: 'maskable',
