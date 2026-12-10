@@ -1,0 +1,6 @@
+{
+  "name": "Русско-турецкие войны: история противостояния",
+  "description": "Образовательное PWA-приложение для систематического изучения истории русско-турецких войн XVI–XX веков, мирных договоров, сражений и проверки знаний.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

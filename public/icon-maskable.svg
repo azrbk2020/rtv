@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bgGradM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2342" />
+      <stop offset="100%" stop-color="#081428" />
+    </linearGradient>
+    <linearGradient id="goldGradM" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#E6C36A" />
+      <stop offset="50%" stop-color="#C59B27" />
+      <stop offset="100%" stop-color="#9A7214" />
+    </linearGradient>
+    <linearGradient id="burgundyGradM" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9B232D" />
+      <stop offset="100%" stop-color="#6B141C" />
+    </linearGradient>
+  </defs>
+  <!-- Full-bleed solid navy background for safe-zone maskable cropping -->
+  <rect width="512" height="512" fill="url(#bgGradM)" />
+  <!-- Scaled to 74% centered inside safe zone -->
+  <g transform="translate(256 256) scale(0.74) translate(-256 -256)">
+    <circle cx="256" cy="256" r="184" fill="none" stroke="#C59B27" stroke-width="2" opacity="0.32" stroke-dasharray="6 8" />
+    <circle cx="256" cy="256" r="144" fill="none" stroke="#C59B27" stroke-width="2" opacity="0.4" />
+    <g stroke="url(#goldGradM)" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <path d="M126 376 C196 314, 274 236, 378 124 C362 152, 336 184, 294 226 C248 272, 194 324, 140 388 Z" fill="url(#goldGradM)" stroke-width="2" />
+      <path d="M104 402 L144 362 M116 358 L148 390" stroke-width="10" />
+      <circle cx="102" cy="404" r="9" fill="url(#goldGradM)" />
+      <path d="M386 376 C316 314, 238 236, 134 124 C150 152, 176 184, 218 226 C264 272, 318 324, 372 388 Z" fill="url(#goldGradM)" stroke-width="2" />
+      <path d="M408 402 L368 362 M396 358 L364 390" stroke-width="10" />
+      <circle cx="410" cy="404" r="9" fill="url(#goldGradM)" />
+    </g>
+    <path d="M256 120 L344 156 L344 252 C344 314 304 358 256 384 C208 358 168 314 168 252 L168 156 Z" fill="url(#burgundyGradM)" stroke="url(#goldGradM)" stroke-width="6" />
+    <path d="M256 138 L328 168 L328 250 C328 302 294 340 256 362 C218 340 184 302 184 250 L184 168 Z" fill="none" stroke="#E6C36A" stroke-width="1.5" opacity="0.5" />
+    <path d="M256 174 L270 226 L316 240 L270 254 L256 316 L242 254 L196 240 L242 226 Z" fill="url(#goldGradM)" />
+    <circle cx="256" cy="240" r="14" fill="#6B141C" stroke="#E6C36A" stroke-width="3" />
+  </g>
+</svg>
