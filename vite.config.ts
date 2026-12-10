@@ -7,6 +7,7 @@ import {VitePWA} from 'vite-plugin-pwa';
 
 export default defineConfig(() => {
   return {
+    base: '/rtv/',
     plugins: [
       react(),
       tailwindcss(),
@@ -14,7 +15,7 @@ export default defineConfig(() => {
         registerType: 'autoUpdate',
         includeAssets: ['favicon.ico', 'apple-touch-icon.png', 'icon.svg'],
         manifest: {
-          id: 'rtv',
+          id: '/rtv/',
           name: 'Русско-турецкие войны: история противостояния',
           short_name: 'Войны РТ',
           description:
@@ -22,8 +23,8 @@ export default defineConfig(() => {
           theme_color: '#0F2342',
           background_color: '#FBF9F5',
           display: 'standalone',
-          start_url: 'rtv',
-          scope: 'rtv',
+          start_url: '/rtv/',
+          scope: '/rtv/',
           lang: 'ru',
           icons: [
             {
